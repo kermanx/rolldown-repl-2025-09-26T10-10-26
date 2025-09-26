@@ -1,0 +1,13 @@
+{
+  "name": "rolldown-repl-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c rolldown.config.ts",
+    "dev": "rolldown --watch"
+  },
+  "dependencies": {
+    "rolldown": "latest"
+  }
+}
